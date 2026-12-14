@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About PDF Tools Studio — Private Browser PDF Tools</title>
+<meta name="description" content="Learn how our local PDF engine works, why files are never uploaded and which features are honest browser-side demos.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e0e12">
+<link rel="canonical" href="https://smallpdf-tools-1ko.pages.dev/about.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PDF Tools Studio">
+<meta property="og:title" content="About PDF Tools Studio — Private Browser PDF Tools">
+<meta property="og:description" content="Learn how our local PDF engine works, why files are never uploaded and which features are honest browser-side demos.">
+<meta property="og:url" content="https://smallpdf-tools-1ko.pages.dev/about.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/tools.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"AboutPage","name":"About PDF Tools Studio","url":"https://smallpdf-tools-1ko.pages.dev/about.html"}</script>
+<script>(function(){var t=null;try{t=localStorage.getItem("smallpdf-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})()</script>
+<script src="assets/js/theme.js" defer></script><script src="assets/js/storage.js" defer></script><script src="assets/js/core.js" defer></script>
+</head>
+<body>
+<div class="demo-banner" data-demo-banner hidden><strong>Demo mode — no real subscription.</strong> Pro features are simulated for demonstration only; no payment is processed.</div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="brand" aria-label="PDF Tools Studio home">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 12h6M10 16h6"/></svg></span><span>PDF Tools Studio</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="/index.html">Home</a><a href="/merge-pdf.html">Merge</a><a href="/split-pdf.html">Split</a><a href="/compress-pdf.html">Compress</a><a href="/rotate-pdf.html">Rotate</a><a href="/jpg-to-pdf.html">JPG to PDF</a><a href="/pdf-to-jpg.html">PDF to JPG</a><a href="/pricing.html">Pricing</a><a href="/faq.html">FAQ</a></nav>
+    <div class="header-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg></button>
+      <a href="/pricing.html" class="btn btn-primary btn-sm">Go Pro</a>
+    </div>
+  </div>
+</header>
+<main>
+<section class="hero"><div class="container"><span class="eyebrow">About the project</span><h1>Small PDF tools, built around privacy</h1><p>PDF Tools Studio is a static website that performs document operations in your browser instead of on a remote server.</p></div></section>
+<section class="section-sm"><div class="container prose">
+  <h2>Why we built it</h2>
+  <p>Most popular PDF websites began as useful utilities and grew into large platforms with accounts, upload queues and subscription funnels. That works for complex jobs such as optical character recognition or collaborative editing, but it is more machinery than a person needs to rotate a scan or join two invoices. We wanted a set of pages that open quickly, explain themselves plainly and finish the job without asking for personal information. The result is a small matrix of six tools sharing one engine and one visual system.</p>
+  <h3>How the local processing works</h3>
+  <p>When you choose a file, the browser reads its bytes into memory. A locally hosted copy of pdf-lib parses the document structure, copies the requested pages and writes a new PDF. For image previews, a locally hosted copy of pdf.js renders a page onto a canvas. Neither library calls a remote endpoint. The only network requests the site makes are for its own HTML, CSS, JavaScript and font-free styling assets, all of which can be served from a static host. Your file never becomes part of a request body.</p>
+  <p>Local storage is used for four small purposes: remembering your light or dark theme, counting today's operations, keeping up to twenty history entries and recording whether the Pro demonstration is active. These values are text, not document contents. If your browser blocks storage, the site continues to work with in-memory values and shows no error. You can remove every stored preference by clearing site data for this address.</p>
+  <h3>Honest limitations</h3>
+  <p>A static site cannot perform true server-side compression, OCR or electronic signatures. Our compression page therefore describes a limited cleanup algorithm and reports the actual size difference instead of claiming a dramatic reduction. Image export starts with the first page in free mode, and the Pro demo explains that multi-page export is simulated. When a library fails to load, the interface offers a browser print fallback. These limits are documented rather than hidden, because trust matters more than a clever screenshot.</p>
+  <p>The whole project is written in plain HTML, CSS and JavaScript with no build step. That makes it easy to audit, easy to host on a content delivery network and easy to keep running when third-party scripts are blocked. If you have a suggestion, the contact page explains how to reach us.</p>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 12h6M10 16h6"/></svg></span><span>PDF Tools Studio</span></a>
+        <p>Private, browser-based PDF tools. Your documents never leave your device and no account is required.</p>
+      </div>
+      <div class="footer-col"><h4>Tools</h4><a href="/merge-pdf.html">Merge PDF</a><a href="/split-pdf.html">Split PDF</a><a href="/compress-pdf.html">Compress PDF</a><a href="/rotate-pdf.html">Rotate PDF</a><a href="/jpg-to-pdf.html">JPG to PDF</a><a href="/pdf-to-jpg.html">PDF to JPG</a></div>
+      <div class="footer-col"><h4>Company</h4><a href="/about.html">About</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a><a href="/pricing.html">Pricing</a></div>
+      <div class="footer-col"><h4>Legal</h4><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a><a href="/404.html">404 Page</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 PDF Tools Studio. All rights reserved.</span><span>All processing happens locally in your browser.</span></div>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

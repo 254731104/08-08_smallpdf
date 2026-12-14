@@ -1,0 +1,20 @@
+# PDF Tools Studio — full toolkit summary
+
+PDF Tools Studio is a static, English-language PDF utility site hosted at https://smallpdf-tools-1ko.pages.dev. Every operation is performed in the visitor's browser with locally hosted copies of pdf-lib and pdf.js. No file is uploaded, no account is required, and only small text preferences are stored under the smallpdf- localStorage prefix.
+
+## Tool matrix
+1. Merge PDF (/merge-pdf.html): add two or more PDFs, reorder them by dragging or arrow buttons, then copy every page into one document with pdf-lib.
+2. Split PDF (/split-pdf.html): parse comma-separated page ranges such as 1-3,5,8-, clamp out-of-bounds values, remove duplicates and export the selected pages.
+3. Compress PDF (/compress-pdf.html): reload without fresh metadata and save with object streams. The result panel reports the true byte change and states clearly that no image stream is re-encoded.
+4. Rotate PDF (/rotate-pdf.html): apply a 90, 180 or 270 degree clockwise rotation to every page while preserving text and vector content.
+5. JPG to PDF (/jpg-to-pdf.html): embed JPG, PNG or converted WebP images into A4 pages, scaling to fit with centered placement and selectable margins.
+6. PDF to JPG (/pdf-to-jpg.html): render the first page with pdf.js at a friendly scale and download a PNG; a print fallback appears when the renderer is unavailable.
+
+## Freemium model
+Free mode records successful operations in smallpdf-usage with a UTC date and a count of two or fewer. At the limit, tool buttons are disabled and an upgrade card appears. Activating the Pro demo from /pricing.html switches smallpdf-pro-demo to active, removes the counter, announces the state with a visible banner and simulates a multi-page image export of up to ten pages. No payment provider is involved.
+
+## Privacy and storage
+Keys: smallpdf-theme (light or dark), smallpdf-usage (date and count), smallpdf-history (up to twenty metadata entries), smallpdf-pro-demo (demo status), smallpdf-last-tool (last visited tool) and smallpdf-options (orientation, margin, quality, rotation). Document bytes, file names with content, extracted text and image pixels are never written to storage.
+
+## Editorial pages
+The site includes full written explanations on the home page, pricing, about, FAQ, contact, privacy, terms and a custom 404 page. Each page carries SEO metadata, JSON-LD and a responsive light/dark layout based on plain HTML, CSS and JavaScript with no build step.

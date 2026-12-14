@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rotate PDF Free — Turn PDF Pages Online · PDF Tools Studio</title>
+<meta name="description" content="Rotate every page by 90, 180 or 270 degrees Local processing, no upload.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e0e12">
+<link rel="canonical" href="https://smallpdf-tools-1ko.pages.dev/rotate-pdf.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PDF Tools Studio">
+<meta property="og:title" content="Rotate PDF Free — Turn PDF Pages Online · PDF Tools Studio">
+<meta property="og:description" content="Rotate every page by 90, 180 or 270 degrees Local processing, no upload.">
+<meta property="og:url" content="https://smallpdf-tools-1ko.pages.dev/rotate-pdf.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/tools.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Rotate PDF","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","url":"https://smallpdf-tools-1ko.pages.dev/rotate-pdf.html","description":"Rotate every page by 90, 180 or 270 degrees","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":"Runs locally in the browser; no upload; no account"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Rotate PDF","step":[{"@type":"HowToStep","name":"Add one PDF document and wait for the first-page preview.","text":"Add one PDF document and wait for the first-page preview."},{"@type":"HowToStep","name":"Choose 90°, 180° or 270° in the options panel.","text":"Choose 90°, 180° or 270° in the options panel."},{"@type":"HowToStep","name":"Click Rotate PDF and download the corrected file.","text":"Click Rotate PDF and download the corrected file."}]}</script>
+<script>(function(){var t=null;try{t=localStorage.getItem("smallpdf-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})()</script>
+<script src="assets/js/theme.js" defer></script><script src="assets/js/storage.js" defer></script><script src="assets/vendor/pdf.min.js" defer></script><script src="assets/vendor/pdf-lib.min.js" defer></script><script src="assets/js/core.js" defer></script>
+</head>
+<body data-tool="rotate-pdf">
+<div class="demo-banner" data-demo-banner hidden><strong>Demo mode — no real subscription.</strong> Pro features are simulated for demonstration only; no payment is processed.</div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="brand" aria-label="PDF Tools Studio home">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 12h6M10 16h6"/></svg></span><span>PDF Tools Studio</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="/index.html">Home</a><a href="/merge-pdf.html">Merge</a><a href="/split-pdf.html">Split</a><a href="/compress-pdf.html">Compress</a><a href="/rotate-pdf.html" class="active">Rotate</a><a href="/jpg-to-pdf.html">JPG to PDF</a><a href="/pdf-to-jpg.html">PDF to JPG</a><a href="/pricing.html">Pricing</a><a href="/faq.html">FAQ</a></nav>
+    <div class="header-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg></button>
+      <a href="/pricing.html" class="btn btn-primary btn-sm">Go Pro</a>
+    </div>
+  </div>
+</header>
+<main>
+<section class="tool-hero container">
+  <span class="eyebrow">Browser-based PDF tool</span>
+  <h1>Rotate every page of a PDF</h1>
+  <p>Turn a sideways scan upright with a 90, 180 or 270 degree clockwise rotation applied to all pages.</p>
+  <div class="home-stats"><span class="usage-pill">Processed locally · <b data-usage-count>0</b> operations today</span><span class="badge badge-success">No upload</span></div>
+</section>
+<section class="container tool-layout">
+  <div class="tool-main">
+    <div class="tool-panel">
+      <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="Choose or drop files">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 16V4m0 0L7 9m5-5l5 5"/><path d="M4 16v3a2 2 0 002 2h12a2 2 0 002-2v-3"/></svg>
+        <h3>Drop your files here</h3>
+        <p>Click to browse or drag files into this area</p>
+        <p class="hint-text">PDF files up to 25 MB each · 50 MB per batch</p>
+      </div>
+      <p id="file-count" class="hint-text" style="margin-top:12px">No files added yet</p>
+      <ul id="file-errors" class="error-list" hidden></ul>
+      <div id="file-list" class="file-list"></div>
+      <div id="progress-wrap" class="progress-track" hidden><div id="progress-fill" class="progress-fill"></div></div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px">
+        <button id="run-btn" class="btn btn-primary btn-lg" type="button">Rotate PDF</button>
+        <button id="clear-btn" class="btn btn-ghost" type="button">Clear files</button>
+      </div>
+      <div id="result" class="result-panel" hidden>
+        <div id="result-body"></div>
+        <div class="result-actions"><button id="download-btn" class="btn btn-primary" type="button">Download</button><button id="result-reset" class="btn btn-ghost" type="button">Process another file</button></div>
+      </div>
+      <div id="upgrade-card" class="upgrade-card" hidden>
+        <h3>Free limit reached — 2 operations per day</h3>
+        <p>Upgrade to Pro ($15/mo demo) for unlimited local operations and extra export options. This is a demonstration state: no payment is taken.</p>
+        <a href="/pricing.html" class="btn btn-primary">See pricing</a>
+      </div>
+    </div>
+  </div>
+  <aside class="tool-side"><div class="tool-panel"><h3>Rotation</h3><div id="rotation" class="segmented wrap" role="group" aria-label="Rotation angle"><button type="button" class="active" data-angle="90">90° CW</button><button type="button" data-angle="180">180°</button><button type="button" data-angle="270">270° CW</button></div><p class="hint-text" style="margin-top:12px">The angle is applied to every page in the document.</p></div><div class="tool-panel"><h3>First-page preview</h3><div id="preview-holder" class="preview-box"><p class="empty-hint">Your page preview will appear here.</p></div><button id="fallback-btn" class="btn btn-outline btn-sm" style="margin-top:12px" type="button" hidden>Use browser print instead</button></div>
+    <div class="tool-panel"><h3>Your daily allowance</h3><p style="color:var(--text-muted);font-size:14px;margin:0 0 10px">Free mode allows <b>2</b> successful operations per day. You have <b data-usage-left>2</b> left.</p><span class="hint-text">Shortcuts: Ctrl+O to upload · Ctrl+Enter to run · Esc to clear</span></div>
+    <div class="ad-slot">Advertisement slot · currently disabled in site.config.json</div>
+  </aside>
+</section>
+<section class="section-sm">
+  <div class="container prose">
+    <h2>How to use this tool</h2>
+    <ol><li>Add one PDF document and wait for the first-page preview.</li><li>Choose 90°, 180° or 270° in the options panel.</li><li>Click Rotate PDF and download the corrected file.</li></ol>
+    <h2>Why choose a local browser tool</h2>
+    <p>Rotation is stored as a page attribute, so the original page content is preserved rather than being rasterized. That means text stays selectable and vector artwork stays sharp. The rotation is relative to the page's current orientation, which matters for documents that already carry a rotation flag from a scanner. A short first-page preview helps you confirm the direction before committing the whole document.</p>
+    <h3>Practical questions</h3>
+    <p>Does it rotate only one page? This version rotates every page consistently. Can I undo it? Choose the complementary angle, for example 270° after 90°, or simply re-upload the untouched original.</p>
+    <p>PDF Tools Studio is a small, focused collection of document utilities. It does not ask for an email address, it does not maintain an account system and it does not keep a copy of your work on a remote server. Each page loads the same small JavaScript engine and a locally hosted copy of pdf-lib, so the tool keeps working even when external content blockers are active. The result panel reports page count, file size and elapsed time so you can see exactly what happened.</p>
+    <p>If the browser cannot initialise a PDF library, the interface never pretends that the job succeeded. Instead you get a clear message and a print-to-PDF fallback. That honesty is deliberate: a document tool should tell you when it cannot do the work, rather than returning a broken file. For larger workflows, the Pro demo page explains which capabilities would need a paid service.</p>
+  </div>
+</section>
+<section class="section-sm"><div class="container"><h2 class="section-title" style="font-size:24px">Keep working with another tool</h2><div class="tool-grid"><a class="card card-hover" href="/merge-pdf.html"><div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/></svg></div><h3>Merge PDF</h3><p>Combine PDF files online in any order</p></a><a class="card card-hover" href="/split-pdf.html"><div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/></svg></div><h3>Split PDF</h3><p>Extract pages or page ranges into a new PDF</p></a><a class="card card-hover" href="/compress-pdf.html"><div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/></svg></div><h3>Compress PDF</h3><p>A local, honest compression demo for PDF files</p></a><a class="card card-hover" href="/rotate-pdf.html"><div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/></svg></div><h3>Rotate PDF</h3><p>Rotate every page by 90, 180 or 270 degrees</p></a><a class="card card-hover" href="/jpg-to-pdf.html"><div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/></svg></div><h3>JPG to PDF</h3><p>Combine JPG and PNG images into one PDF</p></a><a class="card card-hover" href="/pdf-to-jpg.html"><div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/></svg></div><h3>PDF to JPG</h3><p>Render and export the first PDF page as PNG</p></a></div></div></section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 12h6M10 16h6"/></svg></span><span>PDF Tools Studio</span></a>
+        <p>Private, browser-based PDF tools. Your documents never leave your device and no account is required.</p>
+      </div>
+      <div class="footer-col"><h4>Tools</h4><a href="/merge-pdf.html">Merge PDF</a><a href="/split-pdf.html">Split PDF</a><a href="/compress-pdf.html">Compress PDF</a><a href="/rotate-pdf.html">Rotate PDF</a><a href="/jpg-to-pdf.html">JPG to PDF</a><a href="/pdf-to-jpg.html">PDF to JPG</a></div>
+      <div class="footer-col"><h4>Company</h4><a href="/about.html">About</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a><a href="/pricing.html">Pricing</a></div>
+      <div class="footer-col"><h4>Legal</h4><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a><a href="/404.html">404 Page</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 PDF Tools Studio. All rights reserved.</span><span>All processing happens locally in your browser.</span></div>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

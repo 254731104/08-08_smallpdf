@@ -1,0 +1,27 @@
+# PDF Tools Studio
+
+> Private PDF tools that run entirely in the browser. Merge, split, compress, rotate and convert documents without uploading a file.
+
+Canonical domain: https://smallpdf-tools-1ko.pages.dev
+
+## Tools
+- Merge PDF: https://smallpdf-tools-1ko.pages.dev/merge-pdf.html — combine PDFs in a chosen order.
+- Split PDF: https://smallpdf-tools-1ko.pages.dev/split-pdf.html — extract page ranges into a new PDF.
+- Compress PDF: https://smallpdf-tools-1ko.pages.dev/compress-pdf.html — honest local cleanup demo with real size reporting.
+- Rotate PDF: https://smallpdf-tools-1ko.pages.dev/rotate-pdf.html — rotate every page by 90, 180 or 270 degrees.
+- JPG to PDF: https://smallpdf-tools-1ko.pages.dev/jpg-to-pdf.html — combine images into centered A4 pages.
+- PDF to JPG: https://smallpdf-tools-1ko.pages.dev/pdf-to-jpg.html — render and export the first page as PNG.
+
+## Information pages
+- Home: https://smallpdf-tools-1ko.pages.dev/
+- Pricing: https://smallpdf-tools-1ko.pages.dev/pricing.html
+- About: https://smallpdf-tools-1ko.pages.dev/about.html
+- FAQ: https://smallpdf-tools-1ko.pages.dev/faq.html
+- Contact: https://smallpdf-tools-1ko.pages.dev/contact.html
+- Privacy: https://smallpdf-tools-1ko.pages.dev/privacy.html
+- Terms: https://smallpdf-tools-1ko.pages.dev/terms.html
+
+## Key facts
+- Files never leave the browser; pdf-lib and pdf.js are hosted locally.
+- Free mode allows two successful operations per UTC day; Pro is a reversible demo state.
+- All pages are static English HTML with JSON-LD and a locally hosted dark theme.

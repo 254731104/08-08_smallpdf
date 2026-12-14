@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAQ — PDF Tools Studio</title>
+<meta name="description" content="Answers about local PDF processing, upload privacy, free daily limits, page ranges and the Pro demonstration.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e0e12">
+<link rel="canonical" href="https://smallpdf-tools-1ko.pages.dev/faq.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PDF Tools Studio">
+<meta property="og:title" content="FAQ — PDF Tools Studio">
+<meta property="og:description" content="Answers about local PDF processing, upload privacy, free daily limits, page ranges and the Pro demonstration.">
+<meta property="og:url" content="https://smallpdf-tools-1ko.pages.dev/faq.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/tools.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do my PDF files get uploaded anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. Every tool reads the file in your browser, processes the bytes with a local copy of pdf-lib or pdf.js and writes the result back to your device. There is no upload endpoint and no account system."}},{"@type":"Question","name":"How many operations can I run for free?","acceptedAnswer":{"@type":"Answer","text":"Two successful operations per UTC day. The count resets automatically at the next day. Activating the clearly labelled Pro demo on the pricing page removes this local limit for demonstration purposes."}},{"@type":"Question","name":"Can I merge files in a specific order?","acceptedAnswer":{"@type":"Answer","text":"Yes. After adding several PDFs, drag the file cards or use the up and down buttons. The merged document follows the displayed order exactly."}},{"@type":"Question","name":"Which page ranges can I extract?","acceptedAnswer":{"@type":"Answer","text":"Single pages, inclusive ranges such as 2-5, open-ended ranges such as 6- or -3, and comma-separated combinations. Out-of-range numbers are clamped to the document and duplicates are removed."}},{"@type":"Question","name":"Does compression reduce every PDF?","acceptedAnswer":{"@type":"Answer","text":"No. The local demo performs metadata cleanup and saves with object streams, but it does not re-encode image streams. The result panel reports the true size change and explains when a professional compressor would be needed."}},{"@type":"Question","name":"Can I export every page as an image?","acceptedAnswer":{"@type":"Answer","text":"The free version exports the first rendered page. The Pro demo simulates a batch of up to ten separate PNG downloads. No payment is processed."}},{"@type":"Question","name":"What happens if the PDF library cannot load?","acceptedAnswer":{"@type":"Answer","text":"The tool displays a clear message and offers a browser print fallback. It never replaces your document with a blank or broken file."}},{"@type":"Question","name":"Where is my history stored?","acceptedAnswer":{"@type":"Answer","text":"Up to twenty metadata records are kept in your browser's local storage under the smallpdf- prefix. File contents are never stored there."}}]}</script>
+<script>(function(){var t=null;try{t=localStorage.getItem("smallpdf-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})()</script>
+<script src="assets/js/theme.js" defer></script><script src="assets/js/storage.js" defer></script><script src="assets/js/core.js" defer></script>
+</head>
+<body>
+<div class="demo-banner" data-demo-banner hidden><strong>Demo mode — no real subscription.</strong> Pro features are simulated for demonstration only; no payment is processed.</div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="brand" aria-label="PDF Tools Studio home">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 12h6M10 16h6"/></svg></span><span>PDF Tools Studio</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="/index.html">Home</a><a href="/merge-pdf.html">Merge</a><a href="/split-pdf.html">Split</a><a href="/compress-pdf.html">Compress</a><a href="/rotate-pdf.html">Rotate</a><a href="/jpg-to-pdf.html">JPG to PDF</a><a href="/pdf-to-jpg.html">PDF to JPG</a><a href="/pricing.html">Pricing</a><a href="/faq.html" class="active">FAQ</a></nav>
+    <div class="header-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg></button>
+      <a href="/pricing.html" class="btn btn-primary btn-sm">Go Pro</a>
+    </div>
+  </div>
+</header>
+<main>
+<section class="hero"><div class="container"><span class="eyebrow">Help centre</span><h1>Frequently asked questions</h1><p>Straight answers about privacy, daily limits, page ranges and the honest scope of each browser-side tool.</p></div></section>
+<section class="section-sm"><div class="container prose"><details class="faq-item" open><summary>Do my PDF files get uploaded anywhere?</summary><p>No. Every tool reads the file in your browser, processes the bytes with a local copy of pdf-lib or pdf.js and writes the result back to your device. There is no upload endpoint and no account system.</p></details><details class="faq-item" open><summary>How many operations can I run for free?</summary><p>Two successful operations per UTC day. The count resets automatically at the next day. Activating the clearly labelled Pro demo on the pricing page removes this local limit for demonstration purposes.</p></details><details class="faq-item" open><summary>Can I merge files in a specific order?</summary><p>Yes. After adding several PDFs, drag the file cards or use the up and down buttons. The merged document follows the displayed order exactly.</p></details><details class="faq-item" open><summary>Which page ranges can I extract?</summary><p>Single pages, inclusive ranges such as 2-5, open-ended ranges such as 6- or -3, and comma-separated combinations. Out-of-range numbers are clamped to the document and duplicates are removed.</p></details><details class="faq-item" open><summary>Does compression reduce every PDF?</summary><p>No. The local demo performs metadata cleanup and saves with object streams, but it does not re-encode image streams. The result panel reports the true size change and explains when a professional compressor would be needed.</p></details><details class="faq-item" open><summary>Can I export every page as an image?</summary><p>The free version exports the first rendered page. The Pro demo simulates a batch of up to ten separate PNG downloads. No payment is processed.</p></details><details class="faq-item" open><summary>What happens if the PDF library cannot load?</summary><p>The tool displays a clear message and offers a browser print fallback. It never replaces your document with a blank or broken file.</p></details><details class="faq-item" open><summary>Where is my history stored?</summary><p>Up to twenty metadata records are kept in your browser's local storage under the smallpdf- prefix. File contents are never stored there.</p></details>
+  <h2>A note on document privacy</h2>
+  <p>These answers share one theme: the document stays with you. The browser does the work, and the site only remembers small preferences such as the theme choice and the number of operations run today. If you use a shared computer, clear site data after finishing a sensitive job. That removes stored history and resets the daily counter. The tools themselves do not keep a copy of the file after you close the tab.</p>
+  <p>For jobs outside this scope, such as recognising text inside a scan, adding a legally binding electronic signature or editing a document with a team, a dedicated service is a better choice. We would rather describe those limits clearly than pretend a static page can replace a full document platform.</p>
+  <div class="ad-slot" style="margin-top:24px">Advertisement slot · currently disabled in site.config.json</div>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 12h6M10 16h6"/></svg></span><span>PDF Tools Studio</span></a>
+        <p>Private, browser-based PDF tools. Your documents never leave your device and no account is required.</p>
+      </div>
+      <div class="footer-col"><h4>Tools</h4><a href="/merge-pdf.html">Merge PDF</a><a href="/split-pdf.html">Split PDF</a><a href="/compress-pdf.html">Compress PDF</a><a href="/rotate-pdf.html">Rotate PDF</a><a href="/jpg-to-pdf.html">JPG to PDF</a><a href="/pdf-to-jpg.html">PDF to JPG</a></div>
+      <div class="footer-col"><h4>Company</h4><a href="/about.html">About</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a><a href="/pricing.html">Pricing</a></div>
+      <div class="footer-col"><h4>Legal</h4><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a><a href="/404.html">404 Page</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 PDF Tools Studio. All rights reserved.</span><span>All processing happens locally in your browser.</span></div>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,52 @@
+{
+  "brand": "PDF Tools Studio",
+  "domain": "https://smallpdf-tools.pages.dev",
+  "project": "08-smallpdf-PDF工具集",
+  "language": "en-US",
+  "description": "Browser-local PDF tools with a free daily allowance and a reversible Pro demonstration state.",
+  "deploy": {
+    "platform": "Cloudflare Pages",
+    "root": "site",
+    "buildCommand": "",
+    "outputDirectory": "."
+  },
+  "theme": {
+    "key": "smallpdf-theme",
+    "default": "system"
+  },
+  "storage": {
+    "prefix": "smallpdf-",
+    "keys": {
+      "usage": "smallpdf-usage",
+      "history": "smallpdf-history",
+      "proDemo": "smallpdf-pro-demo",
+      "lastTool": "smallpdf-last-tool",
+      "options": "smallpdf-options"
+    },
+    "freeOperationsPerDay": 2,
+    "historyLimit": 20
+  },
+  "adsense": {
+    "enabled": false,
+    "publisherId": "",
+    "note": "Containers are present but no script is injected while enabled is false."
+  },
+  "affiliate": {
+    "enabled": false,
+    "note": "Pricing page contains a clearly labelled placeholder with no tracked links."
+  },
+  "libraries": {
+    "mode": "local",
+    "pdf-lib": "assets/vendor/pdf-lib.min.js",
+    "pdfjs": "assets/vendor/pdf.min.js",
+    "pdfjsWorker": "assets/vendor/pdf.worker.min.js"
+  },
+  "tools": [
+    "merge-pdf",
+    "split-pdf",
+    "compress-pdf",
+    "rotate-pdf",
+    "jpg-to-pdf",
+    "pdf-to-jpg"
+  ]
+}
